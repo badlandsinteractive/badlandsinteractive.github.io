@@ -4,7 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Crumbleworks Privacy Policy</title>
+<meta name="theme-color" content="#1d1f23">
+<link rel="icon" href="../../assets/img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600&display=swap">
 <style>
 /* Layout: one readable column under a charcoal site-sign header with a hazard stripe; plain policy text below. */
@@ -16,7 +19,7 @@
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
   --bg:#16171a; --paper:#1d1f23; --ink:#ecebe7; --muted:#a6a9b0; --line:#30333a; --sign:#0f1012; --sign-ink:#f4f1ea; --gold:#ffc20e; --gold-ink:#ffc20e; --chip:#26282e; color-scheme:dark } }
 :root[data-theme="dark"]{ --bg:#16171a; --paper:#1d1f23; --ink:#ecebe7; --muted:#a6a9b0; --line:#30333a; --sign:#0f1012; --sign-ink:#f4f1ea; --gold:#ffc20e; --gold-ink:#ffc20e; --chip:#26282e; color-scheme:dark }
-body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16.5px;line-height:1.6}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16.5px;line-height:1.6}
 header{background:var(--sign);color:var(--sign-ink)}
 header .in,main{max-width:720px;margin:0 auto;padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
 header .in{padding-block:28px 22px}
@@ -39,17 +42,17 @@ table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px}
 th,td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid var(--line)}
 tr:last-child td{border-bottom:0}
 th{font-family:var(--f-disp);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:13.5px;color:var(--muted);background:var(--chip)}
-.contact{display:inline-block;background:var(--chip);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-weight:600;user-select:all;word-break:break-all}
-footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:40px;padding-top:16px}
+.contact{display:inline-block;background:var(--chip);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-weight:600;word-break:break-all;text-decoration:none}
+.contact:hover{border-color:var(--gold-ink)}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:40px;padding-top:16px}
 </style>
-<style>body{margin:0}</style>
 </head>
 <body>
 <header>
   <div class="in">
     <div class="brand">Crumbleworks</div>
     <h1>Privacy Policy</h1>
-    <div class="meta">Effective November 18, 2026 · Applies to the Crumbleworks game for Android (package com.crumbleworks.game) and its browser version</div>
+    <div class="meta">Effective December 11, 2026 · Applies to the Crumbleworks game for Android (package com.crumbleworks.game) and its browser version</div>
   </div>
   <div class="stripe" aria-hidden="true"></div>
 </header>
@@ -67,14 +70,14 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin
 
   <h2>Who we are</h2>
   <p>Crumbleworks is a demolition puzzle game made by Badlands Interactive ("we", "us"). This policy explains what information the game uses, why, and who it is shared with. Questions about it can be sent to:</p>
-  <p><span class="contact">badlandsinteractivestudio@gmail.com</span></p>
+  <p><a class="contact" href="mailto:badlandsinteractivestudio@gmail.com">badlandsinteractivestudio@gmail.com</a></p>
 
   <h2>Information stored on your device</h2>
-  <p>The game saves your progress and preferences in the app's private storage on your phone (or in your browser's storage for the browser version). This includes levels unlocked, stars, best scores, in-game cash, upgrades, trophies, daily-challenge streaks and settings such as sound and vibration. This data stays on your device. We cannot see it, and it is deleted when you uninstall the app or clear its data.</p>
-  <p>The app asks for one Android permission, <b>vibration</b>, used for haptic feedback when buildings fall. You can turn it off in the game's settings.</p>
+  <p>The game saves your progress and preferences in the app's private storage on your phone (or in your browser's storage for the browser version). This includes buildings demolished, stars, best scores, in-game cash, upgrades, Specials, trophies, receipt codes that stop a purchase being given twice, a short play history used for fixing problems, and settings such as sound and vibration. This data stays on your device. We cannot see it, and it is deleted when you uninstall the app or clear its data.</p>
+  <p>The app uses <b>vibration</b> for haptic feedback when buildings fall; you can turn it off in the game's settings. It also uses your <b>internet connection</b> and the phone's <b>advertising ID</b> for ads and Google Play purchases, as described below. Android may list a few more technical permissions that Google's ads software needs, such as checking whether you are online. The game never asks for your location, camera, microphone, contacts or files.</p>
 
   <h2>Advertising</h2>
-  <p>The free Android version of Crumbleworks shows ads provided by <b>Google AdMob</b>, a service of Google LLC. Some ads are optional ("watch an ad to get a reward"); others may appear between levels. To serve, limit and measure ads and to prevent fraud, the Google Mobile Ads SDK may automatically collect:</p>
+  <p>The free Android version of Crumbleworks shows ads provided by <b>Google AdMob</b>, a service of Google LLC. Some ads are optional ("watch an ad to get a reward"); others may appear between buildings. To serve, limit and measure ads and to prevent fraud, the Google Mobile Ads SDK may automatically collect:</p>
   <div class="table">
     <table>
       <thead><tr><th>Data</th><th>Examples</th><th>Purpose</th></tr></thead>
@@ -91,11 +94,11 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin
   <ul>
     <li><b>Consent:</b> where the law requires it (for example in the European Economic Area, the UK and Switzerland) the game asks for your consent before personalized ads are shown, using Google's consent tool. You can change your choice later from the game's settings.</li>
     <li><b>Advertising ID:</b> you can reset or delete your advertising ID, or opt out of personalized ads, in your phone's settings (Settings › Privacy › Ads, or Settings › Google › Ads, depending on the device).</li>
-    <li><b>Remove ads:</b> an optional purchase removes ads that appear between levels.</li>
+    <li><b>Remove ads:</b> an optional purchase removes the ads that appear between buildings. Ads you choose to watch for a free item stay available.</li>
   </ul>
 
   <h2>Purchases</h2>
-  <p>Crumbleworks offers optional in-app purchases (for example removing ads, a VIP pack or in-game cash). Payments are processed entirely by <b>Google Play</b> under the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and Google Play's terms. We receive only what is needed to deliver what you bought: the product, an order ID and a purchase token that confirms the purchase is genuine. We never receive your payment card, bank details or billing address.</p>
+  <p>Crumbleworks offers optional in-app purchases (removing ads, and packs of Specials such as the Cutter and the Mega bomb). Payments are processed entirely by <b>Google Play</b> under the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and Google Play's terms. We receive only what is needed to deliver what you bought: the product, an order ID and a purchase token that confirms the purchase is genuine. We never receive your payment card, bank details or billing address.</p>
 
   <h2>What we do not do</h2>
   <ul>
@@ -123,9 +126,9 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin
   <p>If the game starts using information in a new way (for example cloud saves or analytics), we will update this page and change the effective date at the top before the new version of the game is released.</p>
 
   <h2>Contact</h2>
-  <p>Badlands Interactive<br>Email: <span class="contact">badlandsinteractivestudio@gmail.com</span></p>
+  <p>Badlands Interactive<br>Email: <a class="contact" href="mailto:badlandsinteractivestudio@gmail.com">badlandsinteractivestudio@gmail.com</a></p>
 
-  <footer>Crumbleworks · Privacy Policy · Effective November 18, 2026</footer>
+  <footer><span>Crumbleworks · Privacy Policy · Effective December 11, 2026</span><a href="https://badlandsinteractive.com/">← Badlands Interactive</a></footer>
 </main>
 
 </body>
