@@ -52,7 +52,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;co
   <div class="in">
     <div class="brand">Crumbleworks</div>
     <h1>Privacy Policy</h1>
-    <div class="meta">Effective December 11, 2026 · Applies to the Crumbleworks game for Android (package com.crumbleworks.game) and its browser version</div>
+    <div class="meta">Effective December 18, 2026 · Applies to the Crumbleworks game for Android (package com.crumbleworks.game) and its browser version</div>
   </div>
   <div class="stripe" aria-hidden="true"></div>
 </header>
@@ -62,8 +62,9 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;co
     <h2 id="short">The short version</h2>
     <ul>
       <li>Crumbleworks has no accounts and no sign-in. We never ask for your name, email, phone number or contacts.</li>
-      <li>Your progress (levels, stars, cash, upgrades, settings) is saved only on your device. We do not run servers that receive it.</li>
-      <li>The Android app shows ads from Google AdMob. Google may collect device identifiers and usage data to show and measure ads, as described below.</li>
+      <li>Your progress (levels, stars, cash, upgrades, settings) is saved only on your device. We do not receive it.</li>
+      <li>The Android app sends us <b>anonymous play stats</b>: how rounds go, how the game is played and how long for. They do not say who you are, and you can turn them off in the game's settings.</li>
+      <li>The Android app shows ads from Google AdMob. The ads are suitable for all ages and <b>not personalized</b>. Google may still collect some device and usage data to show and measure them, as described below.</li>
       <li>Purchases are handled by Google Play. We never see your card or bank details.</li>
     </ul>
   </section>
@@ -73,16 +74,41 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;co
   <p><a class="contact" href="mailto:badlandsinteractivestudio@gmail.com">badlandsinteractivestudio@gmail.com</a></p>
 
   <h2>Information stored on your device</h2>
-  <p>The game saves your progress and preferences in the app's private storage on your phone (or in your browser's storage for the browser version). This includes buildings demolished, stars, best scores, in-game cash, upgrades, Specials, trophies, receipt codes that stop a purchase being given twice, a short play history used for fixing problems, and settings such as sound and vibration. This data stays on your device. We cannot see it, and it is deleted when you uninstall the app or clear its data.</p>
-  <p>The app uses <b>vibration</b> for haptic feedback when buildings fall; you can turn it off in the game's settings. It also uses your <b>internet connection</b> and the phone's <b>advertising ID</b> for ads and Google Play purchases, as described below. Android may list a few more technical permissions that Google's ads software needs, such as checking whether you are online. The game never asks for your location, camera, microphone, contacts or files.</p>
+  <p>The game saves your progress and preferences in the app's private storage on your phone (or in your browser's storage for the browser version). This includes buildings demolished, stars, best scores, in-game cash, upgrades, Specials, trophies, receipt codes that stop a purchase being given twice, a short play history used for fixing problems, and settings such as sound and vibration. Apart from the anonymous play stats described below, this data is not sent to us and we cannot see it. It is removed from your phone when you uninstall the app or clear its data.</p>
+  <p>If backup is turned on in your phone's Android settings, Android may keep a copy of this saved data in your own Google account, so your progress and purchases can come back on a new phone or after you reinstall the game. That backup is run by Google under your account, not by us, and we cannot see it. You can turn it off or delete it in your phone's backup settings.</p>
+  <p>The app uses <b>vibration</b> for haptic feedback when buildings fall; you can turn it off in the game's settings. It also uses your <b>internet connection</b> for ads, Google Play purchases and anonymous play stats, as described below. Android may list a few more technical permissions that Google's ads software brings with it, such as access to the advertising ID and checking whether you are online. The game never asks for your location, camera, microphone, contacts or files.</p>
+
+  <h2>Anonymous play stats</h2>
+  <p>To find what is too hard, too easy, confusing or boring, the Android app sends us one short line after a round and one for each visit to the game. You can turn this off at any time: <b>Settings › Share play stats</b>. The lines hold only counts and totals, never where on the screen you tapped. A line about a round holds:</p>
+  <ul>
+    <li>the building, and whether it was won, lost or left;</li>
+    <li>the percentage destroyed, the goal and stars, the bombs (by size) and Specials used, the length of the round and the time before the first bomb;</li>
+    <li>how often and how far you turned the building, how often you zoomed, and how many taps hit nothing, hit a small item, or were moved to the nearest wall;</li>
+    <li>how many times you have tried that building, and how many times you have finished the whole town;</li>
+    <li>the training step reached.</li>
+  </ul>
+  <p>A line about a visit holds:</p>
+  <ul>
+    <li>how long the game was on the screen, how much of that was spent playing, and the number of rounds;</li>
+    <li>how often you left the game or the screen turned off, for how long in total, and which of the game's screens was open last;</li>
+    <li>how often the Store was opened, how many reward videos were watched, and whether the training was skipped.</li>
+  </ul>
+  <p>Both also hold:</p>
+  <ul>
+    <li>the game's version number, how many times the game has been opened on that phone, and the time the line reached us;</li>
+    <li>a random code made up for that visit, so its lines can be read together. The next time you open the game, or come back after half an hour, it gets a new one.</li>
+  </ul>
+  <p>The stats hold no name, email, device or advertising ID, location or purchases, and we do not link them to you. They travel encrypted to our own service, hosted by <b>Cloudflare</b>. Like any internet connection, sending them uses your IP address; we do not read it or save it with the stats. We do not use them for ads and do not sell them.</p>
 
   <h2>Advertising</h2>
-  <p>The free Android version of Crumbleworks shows ads provided by <b>Google AdMob</b>, a service of Google LLC. Some ads are optional ("watch an ad to get a reward"); others may appear between buildings. To serve, limit and measure ads and to prevent fraud, the Google Mobile Ads SDK may automatically collect:</p>
+  <p>The free Android version of Crumbleworks shows ads provided by <b>Google AdMob</b>, a service of Google LLC. Some ads are optional ("watch an ad to get a reward"); others may appear between buildings.</p>
+  <p>We do not ask for your age, so we treat every player the way Google asks us to treat a child: we tell Google to show only ads rated for general audiences, not to personalize them, and not to use the phone's advertising ID for them.</p>
+  <p>To serve, limit and measure ads and to prevent fraud, the Google Mobile Ads SDK may automatically collect:</p>
   <div class="table">
     <table>
       <thead><tr><th>Data</th><th>Examples</th><th>Purpose</th></tr></thead>
       <tbody>
-        <tr><td>Device identifiers</td><td>Android advertising ID, app set ID</td><td>Ad delivery, frequency limits, measurement, personalization where allowed</td></tr>
+        <tr><td>Device identifiers</td><td>App set ID and similar technical identifiers (not the advertising ID)</td><td>Ad delivery, frequency limits, measurement, fraud prevention</td></tr>
         <tr><td>Approximate location</td><td>Derived from your IP address</td><td>Showing ads suited to your region; legal compliance</td></tr>
         <tr><td>App interactions</td><td>Ads viewed or tapped, app launches</td><td>Measuring ad performance, fraud prevention</td></tr>
         <tr><td>Diagnostics</td><td>Device model, OS version, crash and performance data for the ads SDK</td><td>Keeping ads working reliably</td></tr>
@@ -92,8 +118,8 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;co
   <p>This data is collected and processed by Google, not by us. It is sent encrypted. Google's use of it is described in <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a> and in the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
   <h3>Your ad choices</h3>
   <ul>
-    <li><b>Consent:</b> where the law requires it (for example in the European Economic Area, the UK and Switzerland) the game asks for your consent before personalized ads are shown, using Google's consent tool. You can change your choice later from the game's settings.</li>
-    <li><b>Advertising ID:</b> you can reset or delete your advertising ID, or opt out of personalized ads, in your phone's settings (Settings › Privacy › Ads, or Settings › Google › Ads, depending on the device).</li>
+    <li><b>Consent:</b> where the law requires it (for example in the European Economic Area, the UK and Switzerland) the game asks for your consent about ads and the data they use, with Google's consent tool. Whatever you choose, we ask Google not to personalize the ads. You can change your choice later from the game's settings.</li>
+    <li><b>Advertising ID:</b> you can reset or delete your advertising ID, or opt out of personalized ads in all your apps, in your phone's settings (Settings › Privacy › Ads, or Settings › Google › Ads, depending on the device).</li>
     <li><b>Remove ads:</b> an optional purchase removes the ads that appear between buildings. Ads you choose to watch for a free item stay available.</li>
   </ul>
 
@@ -104,31 +130,31 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;co
   <ul>
     <li>We do not sell your personal information.</li>
     <li>We do not collect your name, email address, contacts, photos, precise location, microphone or camera data.</li>
-    <li>We do not run our own analytics or tracking. If that changes, we will update this policy first.</li>
+    <li>We do not track you across other apps or websites, and our play stats are not linked to you.</li>
   </ul>
 
   <h2>Who data is shared with</h2>
-  <p>The only third parties that receive data from the game are <b>Google</b> as advertising provider (AdMob) and as payment processor (Google Play), for the purposes above. Data may also be disclosed if the law requires it.</p>
+  <p>The third parties that receive data from the game are <b>Google</b>, as advertising provider (AdMob) and payment processor (Google Play), and <b>Cloudflare</b>, which hosts our anonymous play stats, for the purposes above. Data may also be disclosed if the law requires it.</p>
 
   <h2>Children</h2>
   <p>Crumbleworks is meant for a general audience and is not directed at children under 13. We do not knowingly collect personal information from children. If you are a parent and believe your child's information has been collected through the game's ads, contact us and we will help you have it removed with Google.</p>
 
   <h2>Keeping and deleting data</h2>
-  <p>Game progress is kept on your device until you uninstall the app or clear its storage (Settings › Apps › Crumbleworks › Storage › Clear data). We hold no copy. Data collected by Google for ads is kept according to Google's own retention policies; you can manage it at <a href="https://myadcenter.google.com" target="_blank" rel="noopener">My Ad Center</a> and by resetting your advertising ID.</p>
+  <p>Game progress is kept on your device until you uninstall the app or clear its storage (Settings › Apps › Crumbleworks › Storage › Clear data). We hold no copy of it; a copy that Android backup keeps in your Google account is managed in your phone's backup settings. Anonymous play stats are kept for up to 24 months. Because they are not linked to you, we cannot find or delete the lines from one person. Data collected by Google for ads is kept according to Google's own retention policies; you can manage it at <a href="https://myadcenter.google.com" target="_blank" rel="noopener">My Ad Center</a> and by resetting your advertising ID.</p>
 
   <h2>Your rights</h2>
   <p>Depending on where you live (for example under the GDPR, the UK GDPR, Canada's PIPEDA or California's CCPA), you may have the right to access, correct or delete personal information, to object to or limit its use, and to withdraw consent. Because we do not hold personal information about you, most requests are best handled through the controls above or directly with Google. You can always write to us and we will help.</p>
 
   <h2>Security</h2>
-  <p>Game data stays in the app's private storage, which other apps cannot read. Data sent by the ads SDK and Google Play travels over encrypted connections.</p>
+  <p>Game data stays in the app's private storage, which other apps cannot read. Data sent by the ads SDK, Google Play and our play stats travels over encrypted connections.</p>
 
   <h2>Changes to this policy</h2>
-  <p>If the game starts using information in a new way (for example cloud saves or analytics), we will update this page and change the effective date at the top before the new version of the game is released.</p>
+  <p>If the game starts using information in a new way (for example cloud saves), we will update this page and change the effective date at the top before the new version of the game is released.</p>
 
   <h2>Contact</h2>
   <p>Badlands Interactive<br>Email: <a class="contact" href="mailto:badlandsinteractivestudio@gmail.com">badlandsinteractivestudio@gmail.com</a></p>
 
-  <footer><span>Crumbleworks · Privacy Policy · Effective December 11, 2026</span><a href="https://badlandsinteractive.com/">← Badlands Interactive</a></footer>
+  <footer><span>Crumbleworks · Privacy Policy · Effective December 18, 2026</span><a href="/crumbleworks/terms/">Terms of Use</a> <a href="https://badlandsinteractive.com/">← Badlands Interactive</a></footer>
 </main>
 
 </body>
